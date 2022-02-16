@@ -3,8 +3,8 @@
 
 Configuring Kibana dashboard involves 2 steps I,e
 
-1.Visualize the Metrics
-1.Create Kibana Dashboard
+* Visualize the Metrics
+* Create Kibana Dashboard
 
 
 ***
