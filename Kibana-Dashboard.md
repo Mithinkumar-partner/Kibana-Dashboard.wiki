@@ -6,6 +6,7 @@ Configuring Kibana dashboard involves 2 steps I,e
 * Visualize the Metrics
 * Create Kibana Dashboard
 
+Refer https://github.com/ps-sarath/terraform-cloudfoundry-esapm/wiki to setup APM server
 
 ***
 # 1.Visualize the Metrics:
